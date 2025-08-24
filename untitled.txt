@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta Manish sangwan="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Introduction</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      text-align: center;
+      background: linear-gradient(to right, #74ebd5, #ACB6E5);
+      color: #333;
+    }
+    .container {
+      max-width: 600px;
+      margin: auto;
+      padding: 20px;
+    }
+    .card {
+      background: white;
+      border-radius: 15px;
+      padding: 20px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+    }
+    img {
+      width: 120px;
+      height: 120px;
+      border-radius: 50%;
+      margin-bottom: 15px;
+    }
+    h1 {
+      color: #2c3e50;
+    }
+    p {
+      font-size: 18px;
+      line-height: 1.5;
+    }
+    .social a {
+      margin: 0 10px;
+      text-decoration: none;
+      color: #0077b6;
+      font-weight: bold;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="card">
+      <!-- You can replace this with your photo -->
+      <img src="https://via.placeholder.com/120" alt="My Photo">
+      
+      <h1>Hi, I'm [Manish sangwan]</h1>
+      <p>
+        Welcome to my personal webpage! <br>
+        I am from [CHarkhi Dadri/India]. <br>
+        I am interested in [My proffesion is making web page for every one the charge of one webpage is 4$ .]. <br>
+        Currently, I am [ I study in 10th class].
+      </p>
+
+      <div 10th="social">
+        <a href="https://facebook.com/" target="_blank">Facebook</a>
+        <a href="https://instagram.com/" target="_blank">sangwam_manish577
+        </a>
+        <a href="mailto:sangwanmanish7098.com">Email</a>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
